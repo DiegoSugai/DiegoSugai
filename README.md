@@ -4,8 +4,7 @@
 
 I work where data meets AI: building and evaluating ML/NLP systems, data pipelines on AWS, and AI agents that automate real business processes. I like finding the root cause of a problem, reporting results honestly (including when they are not significant), and explaining them clearly to non-technical people.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-diegossugai-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/diegossugai)
-[![Email](https://img.shields.io/badge/Email-diegossugai@gmail.com-D14836?logo=gmail&logoColor=white)](mailto:diegossugai@gmail.com)
+🔗 [LinkedIn](https://linkedin.com/in/diegossugai) · ✉️ [diegossugai@gmail.com](mailto:diegossugai@gmail.com)
 
 ---
 
@@ -40,15 +39,7 @@ Academic project: 2-table model, DAX measures (cancellation rate, average price 
 - **Atvos** — Procurement Intern: supplier scorecard for 8 units (3 data sources); Power Automate flow that removed manual work on ~100 purchase orders/month.
 
 ## 🛠️ Stack
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-Oracle-F80000?logo=oracle&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?logo=apacheairflow&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-EC2%20·%20ECS%20·%20S3-FF9900?logo=amazonwebservices&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+`Python` `SQL (Oracle)` `pandas` `scikit-learn` `Hugging Face` `Airflow` `AWS (EC2 · ECS · S3)` `Power BI` `Git`
 
 **Also:** RAG · LLM APIs · prompt engineering · Power Automate · REST APIs · Excel · R (basics)
 
