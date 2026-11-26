@@ -30,7 +30,7 @@ Scheduled ingestion (2 DAGs, 3× per day) from a ticketing API into S3 for custo
 
 ### 📊 Clinic dashboards (Power BI)
 Academic project: 2-table model, DAX measures (cancellation rate, average price per procedure) and 2 dashboards over 950 appointments and 1,853 procedures.
-- `Power BI` `DAX` `Power Query` → **[repo](#)**
+- `Power BI` `DAX` `Power Query` → **[repo](https://github.com/DiegoSugai/clinic-dashboards-powerbi)**
 
 ---
 
